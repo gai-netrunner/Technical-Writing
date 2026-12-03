@@ -20,7 +20,7 @@ Before you begin, make sure you have the following ready:
 2. **Type `hello-github` into the "Repository name" field, leave all other checkboxes unselected, and click the green `Create repository` button at the bottom.**
    * *Expected Result:* GitHub creates the empty repository and opens a "Quick setup" page displaying a unique HTTPS URL ending in `.git` (for example, `https://github.com`).
 
-   > **  **
+    <img width="1261" height="521" alt="Capture" src="https://github.com/user-attachments/assets/366eded2-c8b7-465d-a08a-ddf11ad3503f" />
 
 3. **Open your command-line terminal on your computer.**
    * *Expected Result:* A terminal window opens displaying a blinking cursor next to your current folder path.
